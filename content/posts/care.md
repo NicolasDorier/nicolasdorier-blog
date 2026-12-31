@@ -35,7 +35,7 @@ Sometimes, even after days of trying to salvage a feature, I still couldn't make
 
 Sometimes, the fix reveals a fundamental architectural weakness that needs to be addressed across the board rather than patched in one place.
 
-I was focused on getting that damn report counter down. Often dealing with a report I didn't care about, filed by someone who didn't care, about a bug nobody cared about, in a feature nobody used.
+I was focused on getting that damn report counter down. Often dealing with a report I didn't care about, filed by someone who didn't care, about a bug nobody would ever see, in a feature nobody used.
 
 After releasing 2.5.1 just before Christmas, I took a break, exhausted and hollow. The very sight of GitHub disgusted me.
 
